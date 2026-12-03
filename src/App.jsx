@@ -8,7 +8,7 @@ import ChatInput from "./components/ChatInput";
 
 import "./App.css";
 
-const API_URL = "http://localhost:5000/api/ai/chat";
+const API_URL = `${import.meta.env.VITE_API_URL}/api/ai/chat`;
 
 function App() {
   const [messages, setMessages] = useState([]);
